@@ -10,7 +10,9 @@ Oficjalne pliki instalacyjne będą publikowane wyłącznie w sekcji **[Releases
 
 > Nie instaluj plików APK podpisanych innym certyfikatem ani zmodyfikowanych przez osoby trzecie.
 
-**Stan na 14 grudnia 2026:** pierwsze publiczne wydanie jest przygotowywane. Oficjalny pakiet APK nie został jeszcze opublikowany.
+**Stan na 14 grudnia 2026:** plik APK w wersji `0.1.0` został przygotowany i podpisany lokalnie oficjalnym certyfikatem. Publikacja w Releases oczekuje na test instalacji i przesłanie pliku. Oficjalny pakiet APK nie został jeszcze opublikowany.
+
+Metadane przygotowanego pakietu znajdują się w [RELEASE_CHECKSUMS.md](RELEASE_CHECKSUMS.md).
 
 Identyfikator aplikacji: `pl.pathofthenyaa.nekogit`
 
