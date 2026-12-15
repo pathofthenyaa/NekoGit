@@ -14,4 +14,4 @@ Zakres ukończonej aplikacji:
 - pobieranie zasobów GitHub Releases;
 - języki PL / EN / RU, ustawienia wyglądu i Kronika Nekorium.
 
-APK został zbudowany i podpisany kluczem wydawniczym. Zweryfikowano zgodność odcisku certyfikatu z kluczem The Path of the Nyaa. Suma SHA-256 pliku została wyliczona lokalnie. Odbiór instalacji na urządzeniu i publikacja GitHub Release pozostają do wykonania. Szczegóły: [RELEASE_CHECKSUMS.md](RELEASE_CHECKSUMS.md).
+Po sprzętowym odbiorze interfejsu wyboru języka scalono SP-NG-011 ([PR #23](https://github.com/margoth-gh/NekoGit/pull/23)). Finalny kandydat APK został ponownie zbudowany z `main` i podpisany kluczem wydawniczym; użytkownik potwierdził odcisk certyfikatu i nową sumę SHA-256. Publikacja GitHub Release i kontrola pobranego assetu pozostają do wykonania. Szczegóły: [RELEASE_CHECKSUMS.md](RELEASE_CHECKSUMS.md).
