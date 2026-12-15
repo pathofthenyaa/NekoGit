@@ -10,7 +10,7 @@ Oficjalne pliki instalacyjne będą publikowane wyłącznie w sekcji **[Releases
 
 > Nie instaluj plików APK podpisanych innym certyfikatem ani zmodyfikowanych przez osoby trzecie.
 
-**Stan na 15 grudnia 2026:** finalny kandydat APK `0.1.0` został przygotowany i podpisany lokalnie po scaleniu SP-NG-011. Publikacja w Releases oczekuje na przesłanie APK i kontrolę integralności przesłanego pliku. Oficjalny pakiet APK nie został jeszcze opublikowany.
+**Stan na 15 grudnia 2026:** oficjalne wydanie [`v0.1.0`](https://github.com/pathofthenyaa/NekoGit/releases/tag/v0.1.0) zostało opublikowane z plikiem `NekoGit-v0.1.0.apk`. Plik podpisano certyfikatem The Path of the Nyaa. Końcowa kontrola polega na porównaniu SHA-256 pobranego assetu z wartością w `RELEASE_CHECKSUMS.md`.
 
 Metadane przygotowanego pakietu znajdują się w [RELEASE_CHECKSUMS.md](RELEASE_CHECKSUMS.md).
 
