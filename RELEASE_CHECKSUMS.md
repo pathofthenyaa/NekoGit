@@ -1,6 +1,6 @@
 # NekoGit v0.1.0 — integralność pakietu APK
 
-**Status: finalny kandydat APK podpisany lokalnie po scaleniu SP-NG-011 (PR #23); jeszcze nieopublikowany.**
+**Status: wydanie [`v0.1.0`](https://github.com/pathofthenyaa/NekoGit/releases/tag/v0.1.0) opublikowane z assetem `NekoGit-v0.1.0.apk`; zgodność SHA-256 pobranego assetu oczekuje na niezależne sprawdzenie.**
 
 Dane dostarczone po lokalnym podpisaniu i weryfikacji narzędziem Android SDK `apksigner` dla finalnego kandydata z 15 grudnia 2026 r.
 
