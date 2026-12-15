@@ -1,8 +1,8 @@
 # Historia wydań NekoGit
 
-## Pierwsze wydanie — w przygotowaniu
+## v0.1.0 — 15 grudnia 2026
 
-Wersja źródłowa: `0.1.0` (`versionCode 1`). Nie jest to jeszcze opublikowane publiczne wydanie.
+Publiczne wydanie: [`v0.1.0`](https://github.com/pathofthenyaa/NekoGit/releases/tag/v0.1.0). Wersja źródłowa: `0.1.0` (`versionCode 1`).
 
 Zakres ukończonej aplikacji:
 
@@ -14,4 +14,4 @@ Zakres ukończonej aplikacji:
 - pobieranie zasobów GitHub Releases;
 - języki PL / EN / RU, ustawienia wyglądu i Kronika Nekorium.
 
-Po sprzętowym odbiorze interfejsu wyboru języka scalono SP-NG-011 ([PR #23](https://github.com/margoth-gh/NekoGit/pull/23)). Finalny kandydat APK został ponownie zbudowany z `main` i podpisany kluczem wydawniczym; użytkownik potwierdził odcisk certyfikatu i nową sumę SHA-256. Publikacja GitHub Release i kontrola pobranego assetu pozostają do wykonania. Szczegóły: [RELEASE_CHECKSUMS.md](RELEASE_CHECKSUMS.md).
+Po sprzętowym odbiorze interfejsu wyboru języka scalono SP-NG-011 ([PR #23](https://github.com/margoth-gh/NekoGit/pull/23)). Finalny kandydat APK został ponownie zbudowany z `main` i podpisany kluczem wydawniczym; użytkownik potwierdził odcisk certyfikatu i nową sumę SHA-256. Wydanie GitHub Release jest publiczne i zawiera `NekoGit-v0.1.0.apk`. Kontrola SHA-256 assetu pobranego z GitHub pozostaje do potwierdzenia. Szczegóły: [RELEASE_CHECKSUMS.md](RELEASE_CHECKSUMS.md).
