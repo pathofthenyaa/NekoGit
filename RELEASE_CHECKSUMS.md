@@ -1,8 +1,8 @@
 # NekoGit v0.1.0 — integralność pakietu APK
 
-**Status: APK przygotowane lokalnie; nieopublikowane.**
+**Status: finalny kandydat APK podpisany lokalnie po scaleniu SP-NG-011 (PR #23); jeszcze nieopublikowany.**
 
-Dane dostarczone po lokalnym podpisaniu i weryfikacji narzędziem Android SDK `apksigner` w dniu 14 grudnia 2026 r.
+Dane dostarczone po lokalnym podpisaniu i weryfikacji narzędziem Android SDK `apksigner` dla finalnego kandydata z 15 grudnia 2026 r.
 
 | Pole | Wartość |
 | --- | --- |
@@ -13,11 +13,13 @@ Dane dostarczone po lokalnym podpisaniu i weryfikacji narzędziem Android SDK `a
 | Certyfikat | `C=PL, O=The Path of the Nyaa, OU=Android Applications, CN=The Path of the Nyaa` |
 | Algorytm klucza | RSA 2048 |
 | Liczba podpisujących | 1 |
+| Scalony PR SP-NG-011 | [#23](https://github.com/margoth-gh/NekoGit/pull/23) |
+| Commit scalający | `3eeb0eac99ad15f73190b27f22ab033e645570a9` |
 
 ## Suma SHA-256 pakietu
 
 ```text
-db38b76a9b9342000db0a968de8fa6e5a7a6daed8a255e2c106de69e583b788d  NekoGit-v0.1.0.apk
+ebea75b211efd7a3b87e40b12f7ed8086e7f1e93a373c354c7b73d64e4a3b7ac  NekoGit-v0.1.0.apk
 ```
 
 ## Odcisk SHA-256 certyfikatu
@@ -35,4 +37,4 @@ sha256sum NekoGit-v0.1.0.apk
 apksigner verify --verbose --print-certs NekoGit-v0.1.0.apk
 ```
 
-**Uwaga:** metadane pochodzą z raportu lokalnego podpisywania. Plik APK nie został jeszcze przesłany do repozytorium, a test instalacji wersji release na urządzeniu nie został jeszcze potwierdzony. Po publikacji należy sprawdzić, czy pobrany z GitHub Releases asset ma identyczną sumę SHA-256.
+**Uwaga:** metadane pochodzą z raportu lokalnego podpisywania. Plik APK nie został jeszcze przesłany do repozytorium, a odbiór UI poprawki SP-NG-011 na urządzeniu został potwierdzony przed finalnym buildem, lecz nie odnotowano odrębnego testu instalacji finalnego pliku z powyższą sumą SHA-256. Po publikacji należy sprawdzić, czy pobrany z GitHub Releases asset ma identyczną sumę SHA-256.
